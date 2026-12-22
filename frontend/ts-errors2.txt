@@ -1,0 +1,22 @@
+src/App.tsx(2,22): error TS2307: Cannot find module './src/pages/Home' or its corresponding type declarations.
+src/components/Map/MapComponent.tsx(10,8): error TS2307: Cannot find module 'react-maplibre-gl' or its corresponding type declarations.
+src/components/Map/MapComponent.tsx(53,34): error TS7031: Binding element 'latitud' implicitly has an 'any' type.
+src/components/Map/MapComponent.tsx(53,43): error TS7031: Binding element 'longitud' implicitly has an 'any' type.
+src/database/indexedDB.ts(97,15): error TS18048: 'event' is possibly 'undefined'.
+src/database/indexedDB.ts(97,29): error TS2339: Property 'result' does not exist on type 'EventTarget'.
+src/database/indexedDB.ts(101,56): error TS18048: 'event' is possibly 'undefined'.
+src/main.tsx(2,21): error TS2307: Cannot find module './src/App' or its corresponding type declarations.
+src/pages/Home.tsx(15,49): error TS2307: Cannot find module '../components/Map/MapMarker' or its corresponding type declarations.
+src/pages/Home.tsx(225,9): error TS2322: Type '{ direccion_id: number; nombre: string; direccion_original: string; latitud: number; longitud: number; orden_visita: number; estado_visita: string; es_siguiente: boolean; }[]' is not assignable to type 'AlmacenamientoDestino[]'.
+  Type '{ direccion_id: number; nombre: string; direccion_original: string; latitud: number; longitud: number; orden_visita: number; estado_visita: string; es_siguiente: boolean; }' is not assignable to type 'AlmacenamientoDestino'.
+    Types of property 'estado_visita' are incompatible.
+      Type 'string' is not assignable to type '"visitado" | "pendiente" | "en_curso"'.
+src/services/speechRecognition.ts(56,48): error TS2339: Property 'transcript' does not exist on type '{ 0: { transcript: string; }; }'.
+src/utils/dinamica.ts(95,31): error TS2686: 'React' refers to a UMD global, but the current file is a module. Consider adding an import instead.
+src/utils/dinamica.ts(96,35): error TS2686: 'React' refers to a UMD global, but the current file is a module. Consider adding an import instead.
+src/utils/dinamica.ts(98,27): error TS2686: 'React' refers to a UMD global, but the current file is a module. Consider adding an import instead.
+src/utils/dinamica.ts(99,29): error TS2686: 'React' refers to a UMD global, but the current file is a module. Consider adding an import instead.
+src/utils/dinamica.ts(100,32): error TS2686: 'React' refers to a UMD global, but the current file is a module. Consider adding an import instead.
+src/utils/dinamica.ts(102,26): error TS2686: 'React' refers to a UMD global, but the current file is a module. Consider adding an import instead.
+src/utils/dinamica.ts(147,34): error TS2686: 'React' refers to a UMD global, but the current file is a module. Consider adding an import instead.
+src/utils/dinamica.ts(163,3): error TS2686: 'React' refers to a UMD global, but the current file is a module. Consider adding an import instead.
