@@ -28,8 +28,13 @@ export function normalizarError(error) {
   return new Error("Error inesperado de comunicación con el servidor.");
 }
 
+const apiUrlConfigurada = (import.meta.env.VITE_API_URL || "/api/v1").replace(/\/+$/, "");
+const baseURL = apiUrlConfigurada.endsWith("/api/v1")
+  ? apiUrlConfigurada
+  : `${apiUrlConfigurada}/api/v1`;
+
 export const api = axios.create({
-  baseURL: import.meta.env.VITE_API_URL || "/api/v1",
+  baseURL,
   timeout: 45000,
   headers: { "Content-Type": "application/json" },
 });
